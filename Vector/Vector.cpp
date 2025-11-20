@@ -59,6 +59,11 @@ for(unsigned i=0;i<vec4.size();i++){
     cout << vec4[i] << endl;
 } cout << endl;
 
+//vector is slow compared to array
+//element access tc for array O(1),same for vector but has some constant args
 // Link :  https://cplusplus.com/reference/vector/vector/
+//2d vector declaration 
+
+vector<vector<int>> vector2d;
 
 }
